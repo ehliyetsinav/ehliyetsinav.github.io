@@ -2,13 +2,13 @@
 {
   "ios": {
     "durum": "on",
-    "mesaj": "🙋‍♂️ Bugün saat 17:15-18:15 saatleri arasi bakim yapılacağı için uygulama hata verebilir. Ya da hic Çalışmayablir. Kısa süre icinde tekrar kullanima açılacaktı. ",
+    "mesaj": "🙋‍♂️ Bugün 17:15-18:15 saatleri arasi bakim yapılacağı için uygulama hata verebilir. Ya da hic Çalışmayablir. Kısa süre icinde tekrar kullanima açılacaktır",
     "popupDurum": "off",
     "popupMesaj": "Bakım çalışması devam ediyor.\nEn kısa sürede çözmeye çalışıyoruz. \nAnlayışınız ve desteğiniz için teşekkür 🙋‍♂️"
   },
   "android": {
     "durum": "on",
-    "mesaj": "🙋‍♂️ Bugün saat 17:15-18:15 saatleri arasi bakim yapılacağı için uygulama hata verebilir. Ya da hic Çalışmayablir. Kısa süre icinde tekrar kullanima açılacaktı. ",
+    "mesaj": "🙋‍♂️ Bugün 17:15-18:15 saatleri arasi bakim yapılacağı için uygulama hata verebilir. Ya da hic Çalışmayablir. Kısa süre icinde tekrar kullanima açılacaktır",
     "popupDurum": "off",  
     "popupMesaj": "Bakım çalışması devam ediyor.\nEn kısa sürede çözmeye çalışıyoruz.\nAnlayışınız ve desteğiniz için teşekkür 🙋‍♂️"
   },
